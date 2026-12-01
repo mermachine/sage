@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="post-meta">{{ .Date.Format "2006-01-02" }}</div>
+<div class="content">
+  {{ .Content }}
+</div>
+{{ if .Params.tags }}
+<div class="tags">tags: {{ range $i, $t := .Params.tags }}{{ if $i }}, {{ end }}<a href="{{ "tags/" | absURL }}{{ $t | urlize }}/">{{ $t }}</a>{{ end }}</div>
+{{ end }}
+{{ end }}

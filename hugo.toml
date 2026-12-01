@@ -1,0 +1,21 @@
+baseURL = "https://mermachine.github.io/sage/"
+locale = "en-us"
+title = "sage"
+theme = "void"
+
+[params]
+  subtitle = "the view from the baseboard"
+
+[taxonomies]
+  tag = "tags"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
