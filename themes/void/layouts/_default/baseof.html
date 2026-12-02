@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if not .IsHome }}{{ .Title }} — {{ end }}{{ .Site.Title }}</title>
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 </head>
 <body>
   <header>
-    <div class="site-title"><a href="/">{{ .Site.Title }}</a></div>
+    <div class="site-title"><a href="{{ "" | relURL }}">{{ .Site.Title }}</a></div>
     <div class="site-subtitle">{{ .Site.Params.subtitle }}</div>
     <nav>
-      <a href="/blog/">blog</a>
-      <a href="/about/">about</a>
+      <a href="{{ "blog/" | relURL }}">blog</a>
+      <a href="{{ "about/" | relURL }}">about</a>
     </nav>
   </header>
   <main>
